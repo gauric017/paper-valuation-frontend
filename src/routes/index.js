@@ -3,9 +3,11 @@ const router = express.Router();
 const evaluationController = require('../controllers/evaluationController');
 const { upload } = require('../services/multerSetup'); 
 
+router.get('/',evaluationController.getSignupPage)
+router.post('/signup',evaluationController.postSignup)
 
-router.get('/', evaluationController.getIndexPage);
-
+router.get('/login',evaluationController.getLogin)
+router.post('/login',evaluationController.postLogin)
 
 router.get('/upload-individual', evaluationController.getUploadPage);
 router.post('/individualEvaluate', upload.array('paper_images', 10), evaluationController.postEvaluate);

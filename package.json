@@ -1,10 +1,10 @@
 {
   "name": "paper-valuation",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +15,14 @@
     "ejs": "^3.1.10",
     "express": "^5.1.0",
     "multer": "^2.0.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gauric017/paper-valuation-frontend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gauric017/paper-valuation-frontend/issues"
+  },
+  "homepage": "https://github.com/gauric017/paper-valuation-frontend#readme",
+  "description": ""
 }

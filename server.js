@@ -25,4 +25,4 @@ app.use((err, req, res, next) => {
 app.listen(PORT, () => { 
     console.log(`Node.js API Gateway running on http://localhost:${PORT}`);
     console.log(`Proxying to Python at ${process.env.PYTHON_API_URL}`);
-});
+}); 

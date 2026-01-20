@@ -2,11 +2,26 @@ const fs = require('fs');
 const FormData = require('form-data');
 const valuationService = require('../services/valuationService');
 
-
-exports.getIndexPage = (req, res) => {
-    res.render('index');
+exports.getSignupPage=(req,res)=>{
+    res.render('sign-up')
 }
 
+exports.postSignup=(req,res)=>{
+    const {name,email,password}=req.body
+    console.log(name,email,password);
+    res.render('index')
+    
+}
+
+exports.getLogin=(req,res)=>{
+    res.render('login')
+}
+
+exports.postLogin=(req,res)=>{
+    const {email,password}=req.body
+
+    res.render('index')
+}
 
 exports.getUploadPage = (req, res) => {
     res.render('individual', { title: 'Upload Paper' });
